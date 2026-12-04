@@ -83,10 +83,10 @@ def draw(path):
     d = ImageDraw.Draw(img)
 
     d.text((M, 120), HEADER, font=small(25), fill=MUTED, spacing=4)
-    d.text((M, 250), "Qwen4-35B-A3B", font=font(92), fill=TEXT, spacing=2)
-    d.text((M, 350), "/ Aboard Hermes", font=font(92), fill=GOLD, spacing=2)
+    d.text((M, 200), "Qwen4-35B-A3B", font=font(92), fill=TEXT, spacing=2)
+    d.text((M, 300), "/ Aboard Hermes", font=font(92), fill=GOLD, spacing=2)
     d.multiline_text(
-        (M, 394),
+        (M, 410),
         "\n".join(wrap(SUB_TITLE, 52)),
         font=font(36),
         fill=TEXT,
@@ -130,12 +130,12 @@ def write_svg(path):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         f'<rect width="{W}" height="{H}" fill="{ABYSS}"/>',
         f'<text x="{M}" y="140" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="25" fill="{MUTED}">{esc(HEADER)}</text>',
-        f'<text x="{M}" y="320" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="{TEXT}">Qwen4-35B-A3B</text>',
-        f'<text x="{M}" y="420" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="{GOLD}">/ Aboard Hermes</text>',
+        f'<text x="{M}" y="300" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="{TEXT}">Qwen4-35B-A3B</text>',
+        f'<text x="{M}" y="400" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="{GOLD}">/ Aboard Hermes</text>',
     ]
     for i, line in enumerate(wrap(SUB_TITLE, 52)):
         out.append(
-            f'<text x="{M}" y="{470 + i * 44}" font-family="Avenir Next, DejaVu Sans, sans-serif" '
+            f'<text x="{M}" y="{450 + i * 38}" font-family="Avenir Next, DejaVu Sans, sans-serif" '
             f'font-size="36" fill="{TEXT}">{esc(line)}</text>'
         )
 

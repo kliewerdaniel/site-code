@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040">
 <rect width="1600" height="1040" fill="#0b1119"/>
 <text x="120" y="140" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="25" fill="#8b98a8">LOCAL INFERENCE LOG · 2026-12-03 to 2026-12-04</text>
-<text x="120" y="320" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="#e8e2d4">Qwen4-35B-A3B</text>
-<text x="120" y="420" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="#d9a648">/ Aboard Hermes</text>
-<text x="120" y="470" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">A 35B / 3B MoE in 4-bit MLX on a 48GB Mac — served,</text>
-<text x="120" y="514" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">wired into Hermes, hit a Metal OOM on 49,643 tokens,</text>
-<text x="120" y="558" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">and fixed with a 4-bit KV cache.</text>
+<text x="120" y="300" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="#e8e2d4">Qwen4-35B-A3B</text>
+<text x="120" y="400" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="92" fill="#d9a648">/ Aboard Hermes</text>
+<text x="120" y="450" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">A 35B / 3B MoE in 4-bit MLX on a 48GB Mac — served,</text>
+<text x="120" y="488" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">wired into Hermes, hit a Metal OOM on 49,643 tokens,</text>
+<text x="120" y="526" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="36" fill="#e8e2d4">and fixed with a 4-bit KV cache.</text>
 <text x="120" y="568" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="20" fill="#8b98a8">THE MODEL</text>
 <text x="120" y="640" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="20" fill="#8b98a8">Total parameters</text>
 <text x="420" y="640" font-family="Avenir Next, DejaVu Sans, sans-serif" font-size="22" fill="#e8e2d4">35 B</text>
