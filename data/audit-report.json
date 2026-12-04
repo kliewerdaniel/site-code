@@ -9,7 +9,7 @@
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 238,
+    "contentUrls": 239,
     "sitemapUrls": 239,
     "builtPages": 238,
     "redirects": 35
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 152505,
+        "bytes": 152554,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 213823,
+        "bytes": 213902,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -233,7 +233,7 @@
     ]
   },
   "routes": {
-    "contentUrls": 238,
+    "contentUrls": 239,
     "handlers": 10,
     "redirects": 35,
     "not200": 0
@@ -1978,7 +1978,7 @@
       "severity": "advisory",
       "kind": "description-long",
       "file": "2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
-      "detail": "description is 298 chars (> 160)"
+      "detail": "description is 323 chars (> 160)"
     },
     {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",

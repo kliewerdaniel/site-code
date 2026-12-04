@@ -43,16 +43,16 @@
 | Path | Type | Bytes | sha256 (first 12) |
 |---|---|---|---|
 | `/llms.txt` | text/plain | 3174 | `2ca31cbca2a7` |
-| `/llms-full.txt` | text/plain | 152505 | `a20ca0d7a4de` |
-| `/agents/index.json` | application/json | 3782 | `d3dc3cd0de2c` |
-| `/agents/catalog.json` | application/json | 213823 | `ec9b4a721ce4` |
+| `/llms-full.txt` | text/plain | 152554 | `9b3927f709ce` |
+| `/agents/index.json` | application/json | 3782 | `ff29c34077ef` |
+| `/agents/catalog.json` | application/json | 213902 | `ff3f93f59e95` |
 | `/agents/graph.json` | application/json | 62846 | `7e0086db7151` |
 | `/agents/book.json` | application/json | 18077 | `8eab67fb31c3` |
 | `/agents/claims.json` | application/json | 108142 | `7e164efaf953` |
 | `/agents/evidence.json` | application/json | 52152 | `8b57c7e84330` |
 | `/agents/proposals.json` | application/json | 7651 | `44d76ed31d27` |
 
-The master index (`/agents/index.json`) lists 9 resources and reports 607.6 KB in total.
+The master index (`/agents/index.json`) lists 9 resources and reports 607.7 KB in total.
 
 ## Validation
 

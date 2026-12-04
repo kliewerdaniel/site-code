@@ -23,7 +23,7 @@
       "falseSupportRate": 1,
       "bytes": 0,
       "requestsPerQuery": 0,
-      "latencyMsPerQuery": 9.982522166666666
+      "latencyMsPerQuery": 18.84914733333335
     },
     "B_catalog_graph_html": {
       "questions": 30,
@@ -33,9 +33,9 @@
       "citationAccuracy": 1,
       "passageRecall": 0.2857142857142857,
       "falseSupportRate": 0.5,
-      "bytes": 11434030,
+      "bytes": 11435027,
       "requestsPerQuery": 2.7,
-      "latencyMsPerQuery": 0.18294313333333131
+      "latencyMsPerQuery": 0.34951796666665774
     },
     "C_catalog_graph_markdown": {
       "questions": 30,
@@ -47,13 +47,13 @@
       "falseSupportRate": 0.6666666666666666,
       "bytes": 1965637,
       "requestsPerQuery": 2.6333333333333333,
-      "latencyMsPerQuery": 0.1634096666666655
+      "latencyMsPerQuery": 0.31549723333333
     }
   },
   "oneTimeBytes": {
-    "A_crawling": 33660489,
-    "B_catalog_graph_html": 276669,
-    "C_catalog_graph_markdown": 276669
+    "A_crawling": 33715546,
+    "B_catalog_graph_html": 276748,
+    "C_catalog_graph_markdown": 276748
   },
   "questions": [
     {
