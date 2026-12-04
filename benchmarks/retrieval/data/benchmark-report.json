@@ -8,7 +8,7 @@
   },
   "localOnly": true,
   "corpus": {
-    "articles": 201,
+    "articles": 203,
     "graphEdges": 98,
     "claims": 109
   },
@@ -23,37 +23,37 @@
       "falseSupportRate": 1,
       "bytes": 0,
       "requestsPerQuery": 0,
-      "latencyMsPerQuery": 11.250855599999996
+      "latencyMsPerQuery": 9.982522166666666
     },
     "B_catalog_graph_html": {
       "questions": 30,
       "documentQuestions": 12,
       "recallAt5": 1,
-      "precisionAt5": 0.6708333333333334,
+      "precisionAt5": 0.6666666666666666,
       "citationAccuracy": 1,
       "passageRecall": 0.2857142857142857,
       "falseSupportRate": 0.5,
-      "bytes": 11110308,
-      "requestsPerQuery": 2.6333333333333333,
-      "latencyMsPerQuery": 0.23212226666666613
+      "bytes": 11434030,
+      "requestsPerQuery": 2.7,
+      "latencyMsPerQuery": 0.18294313333333131
     },
     "C_catalog_graph_markdown": {
       "questions": 30,
       "documentQuestions": 12,
       "recallAt5": 1,
-      "precisionAt5": 0.6708333333333334,
+      "precisionAt5": 0.6666666666666666,
       "citationAccuracy": 1,
       "passageRecall": 0.5714285714285714,
       "falseSupportRate": 0.6666666666666666,
-      "bytes": 1909459,
-      "requestsPerQuery": 2.566666666666667,
-      "latencyMsPerQuery": 0.17033613333332673
+      "bytes": 1965637,
+      "requestsPerQuery": 2.6333333333333333,
+      "latencyMsPerQuery": 0.1634096666666655
     }
   },
   "oneTimeBytes": {
-    "A_crawling": 33336133,
-    "B_catalog_graph_html": 274870,
-    "C_catalog_graph_markdown": 274870
+    "A_crawling": 33660489,
+    "B_catalog_graph_html": 276669,
+    "C_catalog_graph_markdown": 276669
   },
   "questions": [
     {

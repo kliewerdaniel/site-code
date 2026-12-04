@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 204,
-    "published": 202,
+    "posts": 205,
+    "published": 203,
     "drafts": 2,
-    "articles": 202,
+    "articles": 203,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 237,
-    "sitemapUrls": 238,
-    "builtPages": 237,
+    "contentUrls": 238,
+    "sitemapUrls": 239,
+    "builtPages": 238,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 151799,
+        "bytes": 152505,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 212889,
+        "bytes": 213823,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -99,22 +99,22 @@
       },
       {
         "path": "/agents/claims.json",
-        "bytes": 108122,
+        "bytes": 108142,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/evidence.json",
-        "bytes": 52142,
+        "bytes": 52152,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/proposals.json",
-        "bytes": 7641,
+        "bytes": 7651,
         "contentType": "application/json; charset=utf-8"
       }
     ],
     "counts": {
-      "articles": 202,
+      "articles": 203,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 202,
+    "mirrors": 203,
     "fatal": 0,
     "findings": 0
   },
@@ -156,11 +156,11 @@
   },
   "fatal": 0,
   "defects": 10,
-  "advisory": 358,
+  "advisory": 360,
   "byKind": {
     "canonical-mismatch": 10,
-    "description-long": 182,
-    "title-long": 163,
+    "description-long": 183,
+    "title-long": 164,
     "description-missing": 13
   },
   "canonical": {
@@ -233,15 +233,15 @@
     ]
   },
   "routes": {
-    "contentUrls": 237,
+    "contentUrls": 238,
     "handlers": 10,
     "redirects": 35,
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 238,
-    "checked": 237,
-    "builtPages": 237,
+    "sitemapUrls": 239,
+    "checked": 238,
+    "builtPages": 238,
     "fatal": 0
   },
   "defectList": [
@@ -449,6 +449,7 @@
     "description-long:2026-11-20-calibrating-a-terminal-bench-task-agents-could-not-just-read.md",
     "description-long:2026-11-21-what-would-count-as-evidence.md",
     "description-long:2026-11-22-unified-local-creative-production-system.md",
+    "description-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
     "description-missing:2024-11-27-instagram-feed-summarizer.md",
     "description-missing:2024-11-27-reddit-blog-generator.md",
     "description-missing:2024-11-27-swarm-autogen.md",
@@ -624,7 +625,8 @@
     "title-long:2026-11-13-productizing-the-knowledge-compiler.md",
     "title-long:2026-11-18-running-zcode-agent-with-local-ai.md",
     "title-long:2026-11-20-calibrating-a-terminal-bench-task-agents-could-not-just-read.md",
-    "title-long:2026-11-21-what-would-count-as-evidence.md"
+    "title-long:2026-11-21-what-would-count-as-evidence.md",
+    "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md"
   ],
   "findings": [
     {
@@ -1972,6 +1974,13 @@
       "detail": "description is 204 chars (> 160)"
     },
     {
+      "id": "description-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+      "severity": "advisory",
+      "kind": "description-long",
+      "file": "2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+      "detail": "description is 298 chars (> 160)"
+    },
+    {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",
       "severity": "advisory",
       "kind": "description-missing",
@@ -3202,6 +3211,13 @@
       "kind": "title-long",
       "file": "2026-11-21-what-would-count-as-evidence.md",
       "detail": "title is 72 chars (> 70)"
+    },
+    {
+      "id": "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+      "severity": "advisory",
+      "kind": "title-long",
+      "file": "2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+      "detail": "title is 80 chars (> 70)"
     }
   ]
 }
