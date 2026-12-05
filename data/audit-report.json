@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 206,
-    "published": 204,
+    "posts": 207,
+    "published": 205,
     "drafts": 2,
-    "articles": 204,
+    "articles": 205,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 239,
-    "sitemapUrls": 240,
-    "builtPages": 239,
+    "contentUrls": 241,
+    "sitemapUrls": 241,
+    "builtPages": 240,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 153247,
+        "bytes": 153847,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 214807,
+        "bytes": 215613,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -114,7 +114,7 @@
       }
     ],
     "counts": {
-      "articles": 204,
+      "articles": 205,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 204,
+    "mirrors": 205,
     "fatal": 0,
     "findings": 0
   },
@@ -156,11 +156,11 @@
   },
   "fatal": 0,
   "defects": 10,
-  "advisory": 362,
+  "advisory": 364,
   "byKind": {
     "canonical-mismatch": 10,
-    "description-long": 184,
-    "title-long": 165,
+    "description-long": 185,
+    "title-long": 166,
     "description-missing": 13
   },
   "canonical": {
@@ -233,15 +233,15 @@
     ]
   },
   "routes": {
-    "contentUrls": 239,
-    "handlers": 10,
+    "contentUrls": 241,
+    "handlers": 11,
     "redirects": 35,
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 240,
-    "checked": 239,
-    "builtPages": 239,
+    "sitemapUrls": 241,
+    "checked": 240,
+    "builtPages": 240,
     "fatal": 0
   },
   "defectList": [
@@ -451,6 +451,7 @@
     "description-long:2026-11-22-unified-local-creative-production-system.md",
     "description-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
     "description-long:2026-12-04-computational-sovereignty-campaign.md",
+    "description-long:2026-12-04-the-model-proposes-the-machine-decides.md",
     "description-missing:2024-11-27-instagram-feed-summarizer.md",
     "description-missing:2024-11-27-reddit-blog-generator.md",
     "description-missing:2024-11-27-swarm-autogen.md",
@@ -628,7 +629,8 @@
     "title-long:2026-11-20-calibrating-a-terminal-bench-task-agents-could-not-just-read.md",
     "title-long:2026-11-21-what-would-count-as-evidence.md",
     "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
-    "title-long:2026-12-04-computational-sovereignty-campaign.md"
+    "title-long:2026-12-04-computational-sovereignty-campaign.md",
+    "title-long:2026-12-04-the-model-proposes-the-machine-decides.md"
   ],
   "findings": [
     {
@@ -1990,6 +1992,13 @@
       "detail": "description is 279 chars (> 160)"
     },
     {
+      "id": "description-long:2026-12-04-the-model-proposes-the-machine-decides.md",
+      "severity": "advisory",
+      "kind": "description-long",
+      "file": "2026-12-04-the-model-proposes-the-machine-decides.md",
+      "detail": "description is 212 chars (> 160)"
+    },
+    {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",
       "severity": "advisory",
       "kind": "description-missing",
@@ -3234,6 +3243,13 @@
       "kind": "title-long",
       "file": "2026-12-04-computational-sovereignty-campaign.md",
       "detail": "title is 80 chars (> 70)"
+    },
+    {
+      "id": "title-long:2026-12-04-the-model-proposes-the-machine-decides.md",
+      "severity": "advisory",
+      "kind": "title-long",
+      "file": "2026-12-04-the-model-proposes-the-machine-decides.md",
+      "detail": "title is 75 chars (> 70)"
     }
   ]
 }
