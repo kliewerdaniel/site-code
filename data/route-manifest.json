@@ -2,9 +2,9 @@
   "generatedFrom": "scripts/route-manifest.mjs",
   "counts": {
     "static": 13,
-    "blogPosts": 203,
+    "blogPosts": 204,
     "dynamicRoutes": 23,
-    "handlers": 10,
+    "handlers": 11,
     "removedRoutes": 12,
     "legacyRedirects": 23
   },
@@ -226,7 +226,8 @@
     "/blog/2026-11-20-calibrating-a-terminal-bench-task-agents-could-not-just-read",
     "/blog/2026-11-21-what-would-count-as-evidence",
     "/blog/2026-11-22-unified-local-creative-production-system",
-    "/blog/2026-12-03-qwen4-35b-a3b-mlx-local-hermes"
+    "/blog/2026-12-03-qwen4-35b-a3b-mlx-local-hermes",
+    "/blog/2026-12-04-computational-sovereignty-campaign"
   ],
   "dynamic": [
     "/concepts/creative-automation",
@@ -262,6 +263,7 @@
     "/agents/index.json",
     "/agents/proposals.json",
     "/feed.xml",
+    "/go/amazon",
     "/llms-full.txt",
     "/llms.txt"
   ],

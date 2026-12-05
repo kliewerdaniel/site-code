@@ -354,7 +354,7 @@ export default async function HomePage() {
           chapters, {BOOK.price}.
         </p>
         <div className="mt-11 flex flex-wrap items-center gap-4">
-          <AmazonCta />
+          <AmazonCta src="home" />
           <Link
             href="/sample"
             className="inline-flex items-center justify-center rounded-sm border border-rule-2 px-8 py-4 font-mono text-[12px] tracking-[0.14em] text-ink uppercase transition-colors hover:border-gold hover:text-gold"

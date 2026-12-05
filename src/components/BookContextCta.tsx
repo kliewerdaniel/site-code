@@ -26,7 +26,7 @@ export function BookContextCta({
       </p>
       <p className="mt-2 max-w-2xl leading-relaxed text-ink-2">{reason}</p>
       <div className="mt-6 flex flex-wrap items-center gap-4">
-        <AmazonCta secondary />
+        <AmazonCta secondary src="context" />
         <Link
           href={BOOK.sampleUrl}
           className="label transition-colors hover:text-gold"

@@ -235,7 +235,7 @@ export default function SamplePage() {
               Models, retrieval, knowledge graphs, governed agents — built on
               your machine, measured honestly, priced without apology.
             </p>
-            <AmazonCta />
+            <AmazonCta src="sample" />
           </Reveal>
         </Container>
       </section>

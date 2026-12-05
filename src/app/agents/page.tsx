@@ -252,7 +252,7 @@ export default function AgentsPage() {
           .
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <AmazonCta />
+          <AmazonCta src="agents" />
           <Link
             href="/sample"
             className="label transition-colors hover:text-gold"

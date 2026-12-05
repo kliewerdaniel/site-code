@@ -9,14 +9,21 @@ import { BOOK } from "@/config";
 export function AmazonCta({
   secondary = false,
   className = "",
+  src = "site",
 }: {
   secondary?: boolean;
   className?: string;
+  /** Attribution tag for the /go/amazon hop — the surface this CTA lives on. */
+  src?: string;
 }) {
   // `BOOK` is `as const`, so compare against a widened string to keep this
   // a runtime guard rather than a comparison TypeScript can prove constant.
   const url: string = BOOK.amazonUrl;
   const live = url.length > 0 && url !== "#";
+  // Human-facing CTAs go through the first-party hop so the click is
+  // attributable and the destination stays changeable in one place. The
+  // machine-readable resources keep the canonical Amazon URL directly.
+  const href: string = live ? `/go/amazon?src=${encodeURIComponent(src)}` : "#";
   const label = `Buy the hardcover — ${BOOK.price}`;
   const base =
     "inline-flex items-center justify-center rounded-sm px-8 py-4 font-mono text-[12px] font-semibold tracking-[0.14em] uppercase transition-colors";
@@ -27,7 +34,7 @@ export function AmazonCta({
   return (
     <span className={`inline-flex flex-col items-center gap-2 ${className}`}>
       <a
-        href={live ? url : "#"}
+        href={href}
         aria-disabled={!live}
         title={live ? label : "Amazon listing opens at launch"}
         className={`${base} ${styles}`}

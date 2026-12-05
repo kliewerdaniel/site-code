@@ -186,7 +186,7 @@ export default function BookPage() {
                 verification — each one measured, each one runnable.
               </p>
               <div className="flex flex-wrap items-center gap-4">
-                <AmazonCta />
+                <AmazonCta src="book" />
                 <Link
                   href="/sample"
                   className="inline-flex items-center justify-center rounded-sm border border-rule bg-transparent px-7 py-4 font-mono text-[12px] tracking-[0.14em] text-ink uppercase transition-colors hover:border-gold hover:text-gold"
@@ -319,7 +319,7 @@ export default function BookPage() {
               you&apos;ll know exactly what each API call costs you — and you&apos;ll
               have the machine to replace it.
             </p>
-            <AmazonCta />
+            <AmazonCta src="book" />
             <p className="mt-6">
               <Link
                 href="/sample"

@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 205,
-    "published": 203,
+    "posts": 206,
+    "published": 204,
     "drafts": 2,
-    "articles": 203,
+    "articles": 204,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
     "contentUrls": 239,
-    "sitemapUrls": 239,
-    "builtPages": 238,
+    "sitemapUrls": 240,
+    "builtPages": 239,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 152554,
+        "bytes": 153247,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 213902,
+        "bytes": 214807,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -114,7 +114,7 @@
       }
     ],
     "counts": {
-      "articles": 203,
+      "articles": 204,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 203,
+    "mirrors": 204,
     "fatal": 0,
     "findings": 0
   },
@@ -156,11 +156,11 @@
   },
   "fatal": 0,
   "defects": 10,
-  "advisory": 360,
+  "advisory": 362,
   "byKind": {
     "canonical-mismatch": 10,
-    "description-long": 183,
-    "title-long": 164,
+    "description-long": 184,
+    "title-long": 165,
     "description-missing": 13
   },
   "canonical": {
@@ -239,9 +239,9 @@
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 239,
-    "checked": 238,
-    "builtPages": 238,
+    "sitemapUrls": 240,
+    "checked": 239,
+    "builtPages": 239,
     "fatal": 0
   },
   "defectList": [
@@ -450,6 +450,7 @@
     "description-long:2026-11-21-what-would-count-as-evidence.md",
     "description-long:2026-11-22-unified-local-creative-production-system.md",
     "description-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+    "description-long:2026-12-04-computational-sovereignty-campaign.md",
     "description-missing:2024-11-27-instagram-feed-summarizer.md",
     "description-missing:2024-11-27-reddit-blog-generator.md",
     "description-missing:2024-11-27-swarm-autogen.md",
@@ -626,7 +627,8 @@
     "title-long:2026-11-18-running-zcode-agent-with-local-ai.md",
     "title-long:2026-11-20-calibrating-a-terminal-bench-task-agents-could-not-just-read.md",
     "title-long:2026-11-21-what-would-count-as-evidence.md",
-    "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md"
+    "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+    "title-long:2026-12-04-computational-sovereignty-campaign.md"
   ],
   "findings": [
     {
@@ -1981,6 +1983,13 @@
       "detail": "description is 323 chars (> 160)"
     },
     {
+      "id": "description-long:2026-12-04-computational-sovereignty-campaign.md",
+      "severity": "advisory",
+      "kind": "description-long",
+      "file": "2026-12-04-computational-sovereignty-campaign.md",
+      "detail": "description is 279 chars (> 160)"
+    },
+    {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",
       "severity": "advisory",
       "kind": "description-missing",
@@ -3217,6 +3226,13 @@
       "severity": "advisory",
       "kind": "title-long",
       "file": "2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
+      "detail": "title is 80 chars (> 70)"
+    },
+    {
+      "id": "title-long:2026-12-04-computational-sovereignty-campaign.md",
+      "severity": "advisory",
+      "kind": "title-long",
+      "file": "2026-12-04-computational-sovereignty-campaign.md",
       "detail": "title is 80 chars (> 70)"
     }
   ]
