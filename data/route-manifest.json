@@ -2,7 +2,7 @@
   "generatedFrom": "scripts/route-manifest.mjs",
   "counts": {
     "static": 13,
-    "blogPosts": 205,
+    "blogPosts": 206,
     "dynamicRoutes": 23,
     "handlers": 11,
     "removedRoutes": 12,
@@ -228,7 +228,8 @@
     "/blog/2026-11-22-unified-local-creative-production-system",
     "/blog/2026-12-03-qwen4-35b-a3b-mlx-local-hermes",
     "/blog/2026-12-04-computational-sovereignty-campaign",
-    "/blog/2026-12-04-the-model-proposes-the-machine-decides"
+    "/blog/2026-12-04-the-model-proposes-the-machine-decides",
+    "/blog/2026-12-05-the-operator-local-ai-analog-horror-short"
   ],
   "dynamic": [
     "/concepts/creative-automation",

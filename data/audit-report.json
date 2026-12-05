@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 207,
-    "published": 205,
+    "posts": 208,
+    "published": 206,
     "drafts": 2,
-    "articles": 205,
+    "articles": 206,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
     "contentUrls": 241,
-    "sitemapUrls": 241,
-    "builtPages": 240,
+    "sitemapUrls": 242,
+    "builtPages": 241,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 153847,
+        "bytes": 154628,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 215613,
+        "bytes": 216643,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -99,22 +99,22 @@
       },
       {
         "path": "/agents/claims.json",
-        "bytes": 108142,
+        "bytes": 108178,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/evidence.json",
-        "bytes": 52152,
+        "bytes": 52170,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/proposals.json",
-        "bytes": 7651,
+        "bytes": 7669,
         "contentType": "application/json; charset=utf-8"
       }
     ],
     "counts": {
-      "articles": 205,
+      "articles": 206,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 205,
+    "mirrors": 206,
     "fatal": 0,
     "findings": 0
   },
@@ -156,11 +156,11 @@
   },
   "fatal": 0,
   "defects": 10,
-  "advisory": 364,
+  "advisory": 366,
   "byKind": {
     "canonical-mismatch": 10,
-    "description-long": 185,
-    "title-long": 166,
+    "description-long": 186,
+    "title-long": 167,
     "description-missing": 13
   },
   "canonical": {
@@ -239,9 +239,9 @@
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 241,
-    "checked": 240,
-    "builtPages": 240,
+    "sitemapUrls": 242,
+    "checked": 241,
+    "builtPages": 241,
     "fatal": 0
   },
   "defectList": [
@@ -452,6 +452,7 @@
     "description-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
     "description-long:2026-12-04-computational-sovereignty-campaign.md",
     "description-long:2026-12-04-the-model-proposes-the-machine-decides.md",
+    "description-long:2026-12-05-the-operator-local-ai-analog-horror-short.md",
     "description-missing:2024-11-27-instagram-feed-summarizer.md",
     "description-missing:2024-11-27-reddit-blog-generator.md",
     "description-missing:2024-11-27-swarm-autogen.md",
@@ -630,7 +631,8 @@
     "title-long:2026-11-21-what-would-count-as-evidence.md",
     "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
     "title-long:2026-12-04-computational-sovereignty-campaign.md",
-    "title-long:2026-12-04-the-model-proposes-the-machine-decides.md"
+    "title-long:2026-12-04-the-model-proposes-the-machine-decides.md",
+    "title-long:2026-12-05-the-operator-local-ai-analog-horror-short.md"
   ],
   "findings": [
     {
@@ -1999,6 +2001,13 @@
       "detail": "description is 212 chars (> 160)"
     },
     {
+      "id": "description-long:2026-12-05-the-operator-local-ai-analog-horror-short.md",
+      "severity": "advisory",
+      "kind": "description-long",
+      "file": "2026-12-05-the-operator-local-ai-analog-horror-short.md",
+      "detail": "description is 332 chars (> 160)"
+    },
+    {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",
       "severity": "advisory",
       "kind": "description-missing",
@@ -3250,6 +3259,13 @@
       "kind": "title-long",
       "file": "2026-12-04-the-model-proposes-the-machine-decides.md",
       "detail": "title is 75 chars (> 70)"
+    },
+    {
+      "id": "title-long:2026-12-05-the-operator-local-ai-analog-horror-short.md",
+      "severity": "advisory",
+      "kind": "title-long",
+      "file": "2026-12-05-the-operator-local-ai-analog-horror-short.md",
+      "detail": "title is 85 chars (> 70)"
     }
   ]
 }

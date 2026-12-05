@@ -746,5 +746,17 @@
   "/images/2026-11-22-closing-card.jpg": {
     "width": 1200,
     "height": 675
+  },
+  "/images/the-operator-hero.jpg": {
+    "width": 1080,
+    "height": 1920
+  },
+  "/images/the-operator-plates.jpg": {
+    "width": 1016,
+    "height": 1260
+  },
+  "/images/the-operator-frames.jpg": {
+    "width": 1010,
+    "height": 477
   }
 }
