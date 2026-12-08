@@ -89,12 +89,12 @@ const AGENT_ALIAS_REDIRECTS: [string, string][] = [
      `<iframe>` tags inside post markdown are NOT rendered: there is no
      rehype-raw plugin, so react-markdown escapes them, and the YouTube/Vimeo
      embeds in posts render as visible text.
-   - `frame-src` is deliberately unset, so it falls back to `default-src
-     'self'` and no third-party frame can load.
-
-   Verified by grepping content/ for remote image hosts: i.imgur.com (8) and
-   img.shields.io (6) are the only ones. Re-run that grep before shipping a
-   host here that no post uses. */
+   - `frame-src https://www.youtube.com` — added 2026-12-08 for /learn: the
+     series registry embeds each published episode's YouTube short in-page.
+     This is the ONLY third-party frame on the site; the embed's own
+     subresources are governed by YouTube's document CSP, not this one.
+     Anything broader would reopen the door this block was built to close.
+     Re-run that grep before shipping a host here that no page uses. */
 const CSP = [
   "default-src 'self'",
   "object-src 'none'",
@@ -104,6 +104,7 @@ const CSP = [
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://i.imgur.com https://img.shields.io",
+  "frame-src https://www.youtube.com",
   "font-src 'self'",
   "media-src 'self'",
   "connect-src 'self'",
