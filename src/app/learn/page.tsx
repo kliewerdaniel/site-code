@@ -50,46 +50,64 @@ export default function LearnPage() {
                   e.status === "published" ? "published" : "in production"
                 }
               >
-                <div className="block">
-                  <span className="display-md block">{e.title}</span>
-                  <span className="mt-2 block max-w-2xl leading-relaxed text-ink-2">
-                    {e.status === "published" && e.youtube ? (
-                      <Link
-                        href={e.youtube}
-                        className="transition-colors hover:text-gold"
-                      >
-                        Watch the episode ↗
-                      </Link>
-                    ) : (
-                      "In production — sources below are live."
-                    )}
-                  </span>
-                  <span className="mt-2 block max-w-2xl text-sm leading-relaxed text-ink-3">
-                    Sources:{" "}
-                    {e.sources.map((s, i) => (
-                      <span key={s}>
-                        {i > 0 && " · "}
+                <div className="block sm:flex sm:gap-8">
+                  {e.status === "published" && e.youtube && (
+                    <iframe
+                      src={`https://www.youtube.com/embed/${e.youtube.split("/shorts/")[1]}`}
+                      title={`${e.id} — ${e.title}`}
+                      className="w-full max-w-[300px] shrink-0 border border-rule bg-black sm:mt-0 mt-4"
+                      style={{ aspectRatio: "9 / 16" }}
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  )}
+                  <div className="mt-4 block sm:mt-0">
+                    <span className="display-md block">{e.title}</span>
+                    {e.duration_s ? (
+                      <span className="mt-1 block text-sm text-ink-3">
+                        {Math.round(e.duration_s)}s
+                      </span>
+                    ) : null}
+                    <span className="mt-2 block max-w-2xl leading-relaxed text-ink-2">
+                      {e.status === "published" && e.youtube ? (
                         <Link
-                          href={s.replace("https://www.danielkliewer.com", "")}
+                          href={e.youtube}
                           className="transition-colors hover:text-gold"
                         >
-                          {s.split("/blog/")[1]}
+                          Watch on YouTube ↗
                         </Link>
-                      </span>
-                    ))}
-                    {" · "}
-                    {e.repos.map((r, i) => (
-                      <span key={r}>
-                        {i > 0 && " · "}
-                        <Link
-                          href={r}
-                          className="transition-colors hover:text-gold"
-                        >
-                          {r.split("github.com/")[1]}
-                        </Link>
-                      </span>
-                    ))}
-                  </span>
+                      ) : (
+                        "In production — sources below are live."
+                      )}
+                    </span>
+                    <span className="mt-2 block max-w-2xl text-sm leading-relaxed text-ink-3">
+                      Sources:{" "}
+                      {e.sources.map((s, i) => (
+                        <span key={s}>
+                          {i > 0 && " · "}
+                          <Link
+                            href={s.replace("https://www.danielkliewer.com", "")}
+                            className="transition-colors hover:text-gold"
+                          >
+                            {s.split("/blog/")[1]}
+                          </Link>
+                        </span>
+                      ))}
+                      {" · "}
+                      {e.repos.map((r, i) => (
+                        <span key={r}>
+                          {i > 0 && " · "}
+                          <Link
+                            href={r}
+                            className="transition-colors hover:text-gold"
+                          >
+                            {r.split("github.com/")[1]}
+                          </Link>
+                        </span>
+                      ))}
+                    </span>
+                  </div>
                 </div>
               </RuledRow>
             ))}
