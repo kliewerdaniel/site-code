@@ -65,6 +65,7 @@ export const NAV_ITEMS = [
   { label: "Research", href: "/research" },
   { label: "Concepts", href: "/concepts" },
   { label: "Paths", href: "/paths" },
+  { label: "Learn", href: "/learn" },
   { label: "Book", href: "/book" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
