@@ -6,24 +6,24 @@
 
 | Count | Value |
 |---|---|
-| Source files | 208 |
-| Published articles | 206 |
+| Source files | 211 |
+| Published articles | 209 |
 | Drafts (excluded) | 2 |
 | Projects | 12 |
 | Concepts | 8 |
 | Learning paths | 3 |
 | Book chapters | 24 |
-| Graph edges | 98 |
-| Claims | 109 |
-| Evidence records | 109 |
+| Graph edges | 103 |
+| Claims | 114 |
+| Evidence records | 114 |
 | Non-authoritative proposals | 10 |
-| Markdown mirrors | 206 |
+| Markdown mirrors | 209 |
 
 ## Relation graph by type
 
 | Relation | Edges |
 |---|---|
-| `recommends_reading` | 43 |
+| `recommends_reading` | 48 |
 | `implements` | 27 |
 | `documents` | 16 |
 | `prerequisite_for` | 12 |
@@ -42,23 +42,23 @@
 
 | Path | Type | Bytes | sha256 (first 12) |
 |---|---|---|---|
-| `/llms.txt` | text/plain | 3174 | `1f2c93e8d1fe` |
-| `/llms-full.txt` | text/plain | 154628 | `9b3bc05af271` |
-| `/agents/index.json` | application/json | 3782 | `4fdf8b649747` |
-| `/agents/catalog.json` | application/json | 216643 | `50337dc540e4` |
-| `/agents/graph.json` | application/json | 62846 | `7e0086db7151` |
-| `/agents/book.json` | application/json | 18077 | `8eab67fb31c3` |
-| `/agents/claims.json` | application/json | 108178 | `dc83d1cdfcd2` |
-| `/agents/evidence.json` | application/json | 52170 | `8789a758fd41` |
-| `/agents/proposals.json` | application/json | 7669 | `dac88d1e26ce` |
+| `/llms.txt` | text/plain | 3174 | `f7154ff22613` |
+| `/llms-full.txt` | text/plain | 156280 | `bab29b53507a` |
+| `/agents/index.json` | application/json | 3783 | `0c3a68af7ec8` |
+| `/agents/catalog.json` | application/json | 218976 | `dd606ba82e27` |
+| `/agents/graph.json` | application/json | 67650 | `9d7e72d0b7f7` |
+| `/agents/book.json` | application/json | 20099 | `2d19b66085d4` |
+| `/agents/claims.json` | application/json | 112720 | `28ffeca0083b` |
+| `/agents/evidence.json` | application/json | 54853 | `86c7f687ca9b` |
+| `/agents/proposals.json` | application/json | 7253 | `88ec062b1f2d` |
 
-The master index (`/agents/index.json`) lists 9 resources and reports 612.5 KB in total.
+The master index (`/agents/index.json`) lists 9 resources and reports 629.7 KB in total.
 
 ## Validation
 
 | Gate | Result |
 |---|---|
-| Corpus conformance | 0 error(s), 10 warning(s), 550 info |
+| Corpus conformance | 0 error(s), 10 warning(s), 545 info |
 | Content audit | 0 fatal, 0 defect, 0 advisory |
 
 ## Notes

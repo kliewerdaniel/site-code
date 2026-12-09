@@ -305,6 +305,36 @@ export const BOOK_LINKS: BookLink[] = [
     relation: "recommends_reading",
     reason: "Chapter 24 §24.1 caps the book with one complete system; the article is the on-ramp to building it.",
   },
+  {
+    article: "2026-12-09-autonomous-education-pipeline",
+    chapter: 12,
+    relation: "recommends_reading",
+    reason: "Chapter 12, \"Compile-Time Intelligence\" — this article documents a compile-time pipeline from research to a verified, published lesson; the chapter is the book's treatment of the same idea.",
+  },
+  {
+    article: "2026-12-09-autonomous-education-pipeline",
+    chapter: 14,
+    relation: "recommends_reading",
+    reason: "Chapter 14, \"State Machines Over Vibes\" — the pipeline's governed-autonomy episodes are built as explicit state machines with deterministic authorization boundaries; the chapter is the book's treatment of that pattern.",
+  },
+  {
+    article: "2026-12-09-autonomous-education-pipeline",
+    chapter: 15,
+    relation: "recommends_reading",
+    reason: "Chapter 15, \"The Auditor Pattern\" — QC on the delivered file (including audio-vs-take correlation) is the audit step that keeps a staged video from shipping unverified; the chapter is the book's treatment of the auditor pattern.",
+  },
+  {
+    article: "2026-12-09-autonomous-education-pipeline",
+    chapter: 21,
+    relation: "recommends_reading",
+    reason: "Chapter 21, \"Gold Sets and Frozen Benchmarks\" — the transcription-verification threshold and the QC gates are a small gold set over the delivered artifact; the chapter is the book's treatment of verification discipline.",
+  },
+  {
+    article: "2026-12-09-autonomous-education-pipeline",
+    chapter: 23,
+    relation: "recommends_reading",
+    reason: "Chapter 23, \"Shipping Sovereign Software\" — the pipeline's package-then-manually-authorize-upload gate and per-video consent model are shipping decisions; the chapter is the book's treatment of shipping.",
+  },
 ];
 
 /** Reverse index: article slug → the links that mention it. */

@@ -5,10 +5,10 @@
   "summary": {
     "errors": 0,
     "warnings": 10,
-    "info": 550,
-    "articles": 206,
-    "graphEdges": 98,
-    "mirrors": 206
+    "info": 545,
+    "articles": 209,
+    "graphEdges": 103,
+    "mirrors": 209
   },
   "errors": [],
   "warnings": [
@@ -391,11 +391,6 @@
     "content: 2026-12-05-the-operator-local-ai-analog-horror-short.md: description is 332 chars (> 160)",
     "content: 2026-12-05-the-operator-local-ai-analog-horror-short.md: title is 85 chars (> 70)",
     "build: /: <title> is 74 chars (> 70)",
-    "build: /learn/cs-001: <title> is 71 chars (> 70)",
-    "build: /learn/cs-003: <title> is 72 chars (> 70)",
-    "build: /learn/cs-104: <title> is 90 chars (> 70)",
-    "build: /learn/cs-108: <title> is 84 chars (> 70)",
-    "build: /learn/cs-110: <title> is 85 chars (> 70)",
     "build: /blog/2026-12-05-the-operator-local-ai-analog-horror-short: <title> is 85 chars (> 70)",
     "build: /blog/2026-12-04-computational-sovereignty-campaign: <title> is 80 chars (> 70)",
     "build: /blog/2026-12-04-the-model-proposes-the-machine-decides: <title> is 75 chars (> 70)",
@@ -563,16 +558,16 @@
     "build: /blog/2024-10-12-django-react: <title> is 95 chars (> 70)",
     "build: /blog/2024-10-09-how-to-build-a-persona-based-blog-post-generator-with-large-language-models: <title> is 93 chars (> 70)",
     "build: /blog/2024-10-04-detailed-description-of-insight-journal: <title> is 77 chars (> 70)",
-    "/llms.txt: 3174 bytes, sha256:1f2c93e8d1fe",
-    "/llms-full.txt: 154628 bytes, sha256:9b3bc05af271",
-    "/agents/catalog.json: 216643 bytes, sha256:50337dc540e4",
-    "/agents/graph.json: 62846 bytes, sha256:7e0086db7151",
-    "/agents/book.json: 18077 bytes, sha256:8eab67fb31c3",
-    "/agents/claims.json: 108178 bytes, sha256:dc83d1cdfcd2",
-    "/agents/evidence.json: 52170 bytes, sha256:8789a758fd41",
-    "/agents/proposals.json: 7669 bytes, sha256:dac88d1e26ce",
-    "/agents/index.json: 3782 bytes, sha256:4fdf8b649747",
-    "206 markdown mirrors verified against the deterministic render",
+    "/llms.txt: 3174 bytes, sha256:f7154ff22613",
+    "/llms-full.txt: 156280 bytes, sha256:bab29b53507a",
+    "/agents/catalog.json: 218976 bytes, sha256:dd606ba82e27",
+    "/agents/graph.json: 67650 bytes, sha256:9d7e72d0b7f7",
+    "/agents/book.json: 20099 bytes, sha256:2d19b66085d4",
+    "/agents/claims.json: 112720 bytes, sha256:28ffeca0083b",
+    "/agents/evidence.json: 54853 bytes, sha256:86c7f687ca9b",
+    "/agents/proposals.json: 7253 bytes, sha256:88ec062b1f2d",
+    "/agents/index.json: 3783 bytes, sha256:0c3a68af7ec8",
+    "209 markdown mirrors verified against the deterministic render",
     "2 drafts excluded from the corpus"
   ],
   "checks": {
@@ -582,7 +577,7 @@
     },
     "build": {
       "fatal": 0,
-      "findings": 173
+      "findings": 168
     },
     "agents": {
       "fatal": 0,
