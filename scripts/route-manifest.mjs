@@ -22,6 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getAllPosts } from "../src/lib/posts.ts";
+import { EPISODES } from "../src/lib/learn.ts";
 
 const ROOT = process.cwd();
 const APP = path.join(ROOT, "src", "app");
@@ -109,6 +110,9 @@ const dynamic = [
   ...taxonomySlugs("PROJECTS").map((s) => `/projects/${s}`),
   ...taxonomySlugs("CONCEPTS").map((s) => `/concepts/${s}`),
   ...taxonomySlugs("PATHS").map((s) => `/paths/${s}`),
+  // Curriculum lessons: /learn/[id] is prerendered from the episode registry,
+  // one URL per episode, same family as the taxonomy slugs above.
+  ...EPISODES.map((e) => `/learn/${e.id.toLowerCase()}`),
 ].sort();
 
 const manifest = {
