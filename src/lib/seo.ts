@@ -10,20 +10,26 @@ import {
   canonicalFor,
   resolveUpdated,
   jsonLd,
+  videoSchema,
+  iso8601Duration,
   type OgType,
+  type VideoSchemaInput,
 } from "./seo-core";
 
 /* The pure half of this layer (asset constants, the metadata merge, JSON-LD
-   escaping, `updated` fallback, RSS rendering) lives in `./seo-core` so
-   `node --test` can exercise it without a Next build. Re-exported here so the
-   pages and validators have one import site. */
+   escaping, `updated` fallback, RSS rendering) lives in `./seo-core` so it can
+   be exercised by `node --test` without a Next build. Re-exported here so
+   pages and validators have a single import site. */
 export {
   DEFAULT_OG_IMAGE,
   FEED_URL,
-  OG_IMAGE_HEIGHT,
   OG_IMAGE_WIDTH,
+  OG_IMAGE_HEIGHT,
   jsonLd,
+  videoSchema,
+  iso8601Duration,
 };
+export type { VideoSchemaInput };
 
 /* ── Canonical ───────────────────────────────────────────────────────────────
    Every page gets a self-referential canonical so search engines consolidate

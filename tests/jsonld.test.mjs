@@ -15,7 +15,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { absoluteImage, jsonLd } from "../src/lib/seo-core.ts";
+import { absoluteImage, jsonLd, iso8601Duration, videoSchema } from "../src/lib/seo-core.ts";
 
 test("a title containing a script close tag cannot emit a literal </script>", () => {
   const payload = { headline: '</script><img src=x onerror=alert(1)>' };
@@ -81,4 +81,42 @@ test("absoluteImage leaves an absolute URL alone", () => {
 
 test("absoluteImage returns undefined when there is no image", () => {
   assert.equal(absoluteImage(undefined, "https://www.danielkliewer.com"), undefined);
+});
+
+test("iso8601Duration: decimal seconds and minute rollover", () => {
+  assert.equal(iso8601Duration(38.59), "PT38.59S");
+  assert.equal(iso8601Duration(45), "PT45S");
+  assert.equal(iso8601Duration(90), "PT1M30S");
+  assert.equal(iso8601Duration(0), "");
+  assert.equal(iso8601Duration(-5), "");
+  assert.equal(iso8601Duration(Number.NaN), "");
+});
+
+test("videoSchema: every field is a fact about the published record", () => {
+  const schema = videoSchema(
+    {
+      title: "The Model Proposes, the Machine Decides",
+      description: "Explain the four-part governed shape.",
+      youtubeId: "QG0i8ddfhqE",
+      path: "/learn/cs-002",
+      durationS: 44.32,
+      uploadDate: "2026-12-07T10:18:58-08:00",
+    },
+    "https://www.danielkliewer.com"
+  );
+  assert.equal(schema["@type"], "VideoObject");
+  assert.equal(schema.name, "The Model Proposes, the Machine Decides");
+  assert.equal(schema.thumbnailUrl, "https://i.ytimg.com/vi/QG0i8ddfhqE/hqdefault.jpg");
+  assert.equal(schema.url, "https://www.danielkliewer.com/learn/cs-002");
+  assert.equal(schema.duration, "PT44.32S");
+  assert.equal(schema.uploadDate, "2026-12-07T10:18:58-08:00");
+});
+
+test("videoSchema: omits duration and uploadDate when unknown", () => {
+  const schema = videoSchema(
+    { title: "T", description: "D", youtubeId: "abc123", path: "/learn/cs-999" },
+    "https://www.danielkliewer.com"
+  );
+  assert.ok(!("duration" in schema), "duration must be omitted when unknown");
+  assert.ok(!("uploadDate" in schema), "uploadDate must be omitted when unknown");
 });

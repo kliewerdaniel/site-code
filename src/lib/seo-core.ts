@@ -166,6 +166,55 @@ export function absoluteImage(image: string | undefined, siteUrl: string): strin
   return canonicalFor(image, siteUrl);
 }
 
+/* ── VideoObject ───────────────────────────────────────────────────────────
+   Schema.org markup for a curriculum lesson. Every field is a fact about the
+   published record: the title and objective come from the studio registry, the
+   thumbnail is YouTube's own endpoint for the real video id, the duration is
+   the measured runtime, and the upload date is what the studio recorded.
+   Nothing here is inferred.                                                                */
+export interface VideoSchemaInput {
+  title: string;
+  description: string;
+  /** YouTube video id (the tail of the canonical watch/shorts URL). */
+  youtubeId: string;
+  /** Canonical site path of the lesson page. */
+  path: string;
+  /** Measured runtime in seconds, when known. */
+  durationS?: number;
+  /** ISO upload/publish date as recorded by the studio, when known. */
+  uploadDate?: string;
+}
+
+/** ISO-8601 duration from whole-or-decimal seconds (PT38.59S, PT1M30S). */
+export function iso8601Duration(seconds: number): string {
+  if (!Number.isFinite(seconds) || seconds <= 0) return "";
+  const whole = Math.floor(seconds);
+  const frac = seconds - whole;
+  if (whole < 60) {
+    const s = frac > 0 ? seconds.toFixed(2).replace(/0+$/, "").replace(/\.$/, "") : String(whole);
+    return `PT${s}S`;
+  }
+  const m = Math.floor(whole / 60);
+  const s = whole % 60;
+  return `PT${m}M${s}S`;
+}
+
+export function videoSchema(input: VideoSchemaInput, siteUrl: string): Any {
+  const schema: Any = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: input.title,
+    description: input.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${input.youtubeId}/hqdefault.jpg`,
+    embedUrl: canonicalFor(input.path, siteUrl),
+    url: canonicalFor(input.path, siteUrl),
+  };
+  const duration = iso8601Duration(input.durationS ?? 0);
+  if (duration) schema.duration = duration;
+  if (input.uploadDate) schema.uploadDate = input.uploadDate;
+  return schema;
+}
+
 /* ── RSS ─────────────────────────────────────────────────────────────────── */
 export function escapeXml(s: string): string {
   return s
