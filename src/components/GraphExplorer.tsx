@@ -43,6 +43,7 @@ interface Evidence {
 }
 
 const TYPE_COLORS: Record<ExplorerNodeType, string> = {
+  lesson: "#ffc370",
   concept: "#c9a227",
   project: "#6f9fb8",
   article: "#8a8f98",
@@ -52,6 +53,7 @@ const TYPE_COLORS: Record<ExplorerNodeType, string> = {
 };
 
 const TYPE_RADII: Record<ExplorerNodeType, number> = {
+  lesson: 8,
   concept: 9,
   project: 8,
   article: 5,

@@ -5,6 +5,7 @@
 // is deterministic so the same corpus always produces the same layout.
 
 export type ExplorerNodeType =
+  | "lesson"
   | "concept"
   | "project"
   | "article"
@@ -37,6 +38,8 @@ export interface ExplorerInput {
   concepts: Array<{ slug: string; name: string; url: string }>;
   paths: Array<{ slug: string; name: string; url: string }>;
   chapters: Array<{ n: number; title: string; url: string }>;
+  /** Curriculum lessons. Optional: /graph omits them, /learn supplies them. */
+  lessons?: Array<{ id: string; title: string; url: string }>;
   edges: Array<{
     id: string;
     from: string;
@@ -56,6 +59,7 @@ export interface ExplorerData {
 }
 
 export const NODE_TYPE_ORDER: ExplorerNodeType[] = [
+  "lesson",
   "concept",
   "project",
   "article",
@@ -65,6 +69,7 @@ export const NODE_TYPE_ORDER: ExplorerNodeType[] = [
 ];
 
 export function nodeType(id: string): ExplorerNodeType {
+  if (id.startsWith("/learn/")) return "lesson";
   if (id.startsWith("/blog/")) return "article";
   if (id.startsWith("/projects/")) return "project";
   if (id.startsWith("/concepts/")) return "concept";
@@ -109,6 +114,7 @@ export function buildExplorerData(input: ExplorerInput): ExplorerData {
   for (const c of input.concepts) add(`/concepts/${c.slug}`, c.name, c.url);
   for (const p of input.paths) add(`/paths/${p.slug}`, p.name, p.url);
   for (const c of input.chapters) add(`chapter:${c.n}`, c.title, c.url);
+  for (const l of input.lessons ?? []) add(`/learn/${l.id}`, l.title, l.url);
 
   const edges: ExplorerEdge[] = [];
   for (const e of input.edges) {

@@ -165,3 +165,45 @@ test("filterNodes/filterEdges: query, type and relation filters", () => {
   const all = filterEdges(data.edges, new Set(), visible);
   assert.equal(all.length, 1);
 });
+
+test("lesson nodes: /learn/ ids type as lesson and sort first", () => {
+  const withLessons = buildExplorerData({
+    ...INPUT,
+    lessons: [
+      { id: "cs-001", title: "Lesson one", url: "https://x.test/learn/cs-001" },
+      { id: "cs-002", title: "Lesson two", url: "https://x.test/learn/cs-002" },
+    ],
+    edges: [
+      ...INPUT.edges,
+      {
+        id: "teaches:/learn/cs-001->/concepts/c1",
+        from: "/learn/cs-001",
+        to: "/concepts/c1",
+        type: "teaches",
+        status: "declared",
+        verification: "curated",
+        provenance: { source: "curriculum.ts", fingerprint: "abc" },
+      },
+    ],
+  });
+  const lessons = withLessons.nodes.filter((n) => n.type === "lesson");
+  assert.equal(lessons.length, 2);
+  assert.ok(lessons.some((n) => n.id === "/learn/cs-001"));
+  // lessons sort before concepts in the deterministic order
+  assert.ok(
+    withLessons.nodeTypes.indexOf("lesson") < withLessons.nodeTypes.indexOf("concept"),
+    "lesson must sort before concept"
+  );
+  // the lesson edge resolves against the lesson node
+  const teachEdge = withLessons.edges.find((e) => e.type === "teaches");
+  assert.ok(teachEdge);
+  assert.ok(withLessons.nodes.some((n) => n.id === teachEdge.from));
+});
+
+test("lesson nodes: /graph input without lessons is unchanged", () => {
+  // the authoritative /graph page passes no lessons; its node set must not
+  // gain a lesson type.
+  const data = buildExplorerData(INPUT);
+  assert.ok(!data.nodes.some((n) => n.type === "lesson"));
+  assert.ok(!data.nodeTypes.includes("lesson"));
+});
