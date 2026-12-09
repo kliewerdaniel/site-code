@@ -194,9 +194,9 @@ export function GraphExplorer({
   }, [visibleNodes]);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[19rem_minmax(0,1fr)_22rem]">
+    <div className="grid min-w-0 gap-8 lg:grid-cols-[19rem_minmax(0,1fr)_22rem]">
       {/* ── Controls + entity list (the no-JS fallback navigation) ─────────── */}
-      <div className="space-y-5">
+      <div className="min-w-0 space-y-5">
         <div>
           <label htmlFor="graph-search" className="label block text-gold">
             Search entities
@@ -294,7 +294,7 @@ export function GraphExplorer({
       </div>
 
       {/* ── Graph ──────────────────────────────────────────────────────────── */}
-      <div>
+      <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-3">
           <label htmlFor="graph-depth" className="label text-gold">
             Depth
@@ -406,7 +406,7 @@ export function GraphExplorer({
       {/* ── Detail panel ───────────────────────────────────────────────────── */}
       <aside
         aria-live="polite"
-        className="border border-rule bg-void-2 p-5"
+        className="min-w-0 border border-rule bg-void-2 p-5"
       >
         {!selectedNode ? (
           <p className="text-ink-3">
