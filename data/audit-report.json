@@ -9,9 +9,9 @@
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 241,
-    "sitemapUrls": 242,
-    "builtPages": 241,
+    "contentUrls": 268,
+    "sitemapUrls": 268,
+    "builtPages": 267,
     "redirects": 35
   },
   "relations": {
@@ -233,15 +233,15 @@
     ]
   },
   "routes": {
-    "contentUrls": 241,
+    "contentUrls": 268,
     "handlers": 11,
     "redirects": 35,
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 242,
-    "checked": 241,
-    "builtPages": 241,
+    "sitemapUrls": 268,
+    "checked": 267,
+    "builtPages": 267,
     "fatal": 0
   },
   "defectList": [

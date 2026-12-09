@@ -5,7 +5,7 @@
   "summary": {
     "errors": 0,
     "warnings": 10,
-    "info": 545,
+    "info": 550,
     "articles": 206,
     "graphEdges": 98,
     "mirrors": 206
@@ -391,6 +391,11 @@
     "content: 2026-12-05-the-operator-local-ai-analog-horror-short.md: description is 332 chars (> 160)",
     "content: 2026-12-05-the-operator-local-ai-analog-horror-short.md: title is 85 chars (> 70)",
     "build: /: <title> is 74 chars (> 70)",
+    "build: /learn/cs-001: <title> is 71 chars (> 70)",
+    "build: /learn/cs-003: <title> is 72 chars (> 70)",
+    "build: /learn/cs-104: <title> is 90 chars (> 70)",
+    "build: /learn/cs-108: <title> is 84 chars (> 70)",
+    "build: /learn/cs-110: <title> is 85 chars (> 70)",
     "build: /blog/2026-12-05-the-operator-local-ai-analog-horror-short: <title> is 85 chars (> 70)",
     "build: /blog/2026-12-04-computational-sovereignty-campaign: <title> is 80 chars (> 70)",
     "build: /blog/2026-12-04-the-model-proposes-the-machine-decides: <title> is 75 chars (> 70)",
@@ -577,7 +582,7 @@
     },
     "build": {
       "fatal": 0,
-      "findings": 168
+      "findings": 173
     },
     "agents": {
       "fatal": 0,
