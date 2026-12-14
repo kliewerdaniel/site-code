@@ -766,5 +766,25 @@
   "/images/cs134-benchmark.png": {
     "width": 1600,
     "height": 787
+  },
+  "/images/2026-12-14-ideogram46-hero.png": {
+    "width": 512,
+    "height": 512
+  },
+  "/images/ideogram-apple-t2i.png": {
+    "width": 512,
+    "height": 512
+  },
+  "/images/ideogram-fox-t2i.png": {
+    "width": 512,
+    "height": 512
+  },
+  "/images/ideogram-fox-red-edit.png": {
+    "width": 512,
+    "height": 512
+  },
+  "/images/ideogram-home-office-9x16.png": {
+    "width": 864,
+    "height": 1536
   }
 }
