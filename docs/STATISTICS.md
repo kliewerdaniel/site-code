@@ -6,8 +6,8 @@
 
 | Count | Value |
 |---|---|
-| Source files | 211 |
-| Published articles | 209 |
+| Source files | 213 |
+| Published articles | 211 |
 | Drafts (excluded) | 2 |
 | Projects | 12 |
 | Concepts | 8 |
