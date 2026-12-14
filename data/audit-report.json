@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 213,
-    "published": 211,
+    "posts": 214,
+    "published": 212,
     "drafts": 2,
-    "articles": 211,
+    "articles": 212,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 269,
-    "sitemapUrls": 273,
-    "builtPages": 272,
+    "contentUrls": 273,
+    "sitemapUrls": 274,
+    "builtPages": 273,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 157549,
+        "bytes": 158320,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 220780,
+        "bytes": 221851,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -99,22 +99,22 @@
       },
       {
         "path": "/agents/claims.json",
-        "bytes": 112876,
+        "bytes": 113244,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/evidence.json",
-        "bytes": 54931,
+        "bytes": 55115,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/proposals.json",
-        "bytes": 7331,
+        "bytes": 7515,
         "contentType": "application/json; charset=utf-8"
       }
     ],
     "counts": {
-      "articles": 211,
+      "articles": 212,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 211,
+    "mirrors": 212,
     "fatal": 0,
     "findings": 0
   },
@@ -156,11 +156,11 @@
   },
   "fatal": 0,
   "defects": 10,
-  "advisory": 366,
+  "advisory": 368,
   "byKind": {
     "canonical-mismatch": 10,
-    "description-long": 186,
-    "title-long": 167,
+    "description-long": 187,
+    "title-long": 168,
     "description-missing": 13
   },
   "canonical": {
@@ -233,15 +233,15 @@
     ]
   },
   "routes": {
-    "contentUrls": 269,
+    "contentUrls": 273,
     "handlers": 11,
     "redirects": 35,
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 273,
-    "checked": 272,
-    "builtPages": 272,
+    "sitemapUrls": 274,
+    "checked": 273,
+    "builtPages": 273,
     "fatal": 0
   },
   "defectList": [
@@ -453,6 +453,7 @@
     "description-long:2026-12-04-computational-sovereignty-campaign.md",
     "description-long:2026-12-04-the-model-proposes-the-machine-decides.md",
     "description-long:2026-12-05-the-operator-local-ai-analog-horror-short.md",
+    "description-long:2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md",
     "description-missing:2024-11-27-instagram-feed-summarizer.md",
     "description-missing:2024-11-27-reddit-blog-generator.md",
     "description-missing:2024-11-27-swarm-autogen.md",
@@ -632,7 +633,8 @@
     "title-long:2026-12-03-qwen4-35b-a3b-mlx-local-hermes.md",
     "title-long:2026-12-04-computational-sovereignty-campaign.md",
     "title-long:2026-12-04-the-model-proposes-the-machine-decides.md",
-    "title-long:2026-12-05-the-operator-local-ai-analog-horror-short.md"
+    "title-long:2026-12-05-the-operator-local-ai-analog-horror-short.md",
+    "title-long:2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md"
   ],
   "findings": [
     {
@@ -2008,6 +2010,13 @@
       "detail": "description is 332 chars (> 160)"
     },
     {
+      "id": "description-long:2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md",
+      "severity": "advisory",
+      "kind": "description-long",
+      "file": "2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md",
+      "detail": "description is 183 chars (> 160)"
+    },
+    {
       "id": "description-missing:2024-11-27-instagram-feed-summarizer.md",
       "severity": "advisory",
       "kind": "description-missing",
@@ -3266,6 +3275,13 @@
       "kind": "title-long",
       "file": "2026-12-05-the-operator-local-ai-analog-horror-short.md",
       "detail": "title is 85 chars (> 70)"
+    },
+    {
+      "id": "title-long:2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md",
+      "severity": "advisory",
+      "kind": "title-long",
+      "file": "2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution.md",
+      "detail": "title is 73 chars (> 70)"
     }
   ]
 }

@@ -6,8 +6,8 @@
 
 | Count | Value |
 |---|---|
-| Source files | 213 |
-| Published articles | 211 |
+| Source files | 214 |
+| Published articles | 212 |
 | Drafts (excluded) | 2 |
 | Projects | 12 |
 | Concepts | 8 |
@@ -17,7 +17,7 @@
 | Claims | 114 |
 | Evidence records | 114 |
 | Non-authoritative proposals | 10 |
-| Markdown mirrors | 211 |
+| Markdown mirrors | 212 |
 
 ## Relation graph by type
 
@@ -42,23 +42,23 @@
 
 | Path | Type | Bytes | sha256 (first 12) |
 |---|---|---|---|
-| `/llms.txt` | text/plain | 3174 | `f2b8e5db92d7` |
-| `/llms-full.txt` | text/plain | 157549 | `12b67397cbb6` |
-| `/agents/index.json` | application/json | 3783 | `fb005c4c5d87` |
-| `/agents/catalog.json` | application/json | 220780 | `8371189b193e` |
+| `/llms.txt` | text/plain | 3174 | `7b37d8e8466b` |
+| `/llms-full.txt` | text/plain | 158320 | `9a4710121b31` |
+| `/agents/index.json` | application/json | 3783 | `2201f8adb1e8` |
+| `/agents/catalog.json` | application/json | 221851 | `07bca740fc3c` |
 | `/agents/graph.json` | application/json | 67650 | `9d7e72d0b7f7` |
 | `/agents/book.json` | application/json | 20099 | `2d19b66085d4` |
-| `/agents/claims.json` | application/json | 112876 | `d827292b91df` |
-| `/agents/evidence.json` | application/json | 54931 | `e7ab39048231` |
-| `/agents/proposals.json` | application/json | 7331 | `ec01a946d484` |
+| `/agents/claims.json` | application/json | 113244 | `0d53aeea2931` |
+| `/agents/evidence.json` | application/json | 55115 | `9d7adc0e0fc1` |
+| `/agents/proposals.json` | application/json | 7515 | `be341a3a94e1` |
 
-The master index (`/agents/index.json`) lists 9 resources and reports 633.0 KB in total.
+The master index (`/agents/index.json`) lists 9 resources and reports 635.5 KB in total.
 
 ## Validation
 
 | Gate | Result |
 |---|---|
-| Corpus conformance | 0 error(s), 10 warning(s), 550 info |
+| Corpus conformance | 0 error(s), 10 warning(s), 553 info |
 | Content audit | 0 fatal, 0 defect, 0 advisory |
 
 ## Notes

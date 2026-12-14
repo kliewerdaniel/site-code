@@ -2,7 +2,7 @@
   "generatedFrom": "scripts/route-manifest.mjs",
   "counts": {
     "static": 14,
-    "blogPosts": 211,
+    "blogPosts": 212,
     "dynamicRoutes": 48,
     "handlers": 11,
     "removedRoutes": 12,
@@ -235,7 +235,8 @@
     "/blog/2026-12-08-the-tag-is-not-the-model",
     "/blog/2026-12-09-autonomous-education-pipeline",
     "/blog/2026-12-12-recursive-self-improvement",
-    "/blog/2026-12-13-the-engineering-of-bounded-recursive-self-improvement"
+    "/blog/2026-12-13-the-engineering-of-bounded-recursive-self-improvement",
+    "/blog/2026-12-14-the-self-improving-agent-engineering-autonomous-infrastructure-evolution"
   ],
   "dynamic": [
     "/concepts/creative-automation",
