@@ -8,22 +8,22 @@
   },
   "localOnly": true,
   "corpus": {
-    "articles": 206,
-    "graphEdges": 98,
-    "claims": 109
+    "articles": 214,
+    "graphEdges": 103,
+    "claims": 114
   },
   "architectures": {
     "A_crawling": {
       "questions": 30,
       "documentQuestions": 12,
-      "recallAt5": 0.14583333333333334,
-      "precisionAt5": 0.05000000000000001,
-      "citationAccuracy": 0.25,
-      "passageRecall": 0.8571428571428571,
+      "recallAt5": 0.22916666666666666,
+      "precisionAt5": 0.06666666666666667,
+      "citationAccuracy": 0.3333333333333333,
+      "passageRecall": 0.8095238095238095,
       "falseSupportRate": 1,
       "bytes": 0,
       "requestsPerQuery": 0,
-      "latencyMsPerQuery": 10.793466499999996
+      "latencyMsPerQuery": 10.928345699999998
     },
     "B_catalog_graph_html": {
       "questions": 30,
@@ -33,9 +33,9 @@
       "citationAccuracy": 1,
       "passageRecall": 0.2857142857142857,
       "falseSupportRate": 0.5,
-      "bytes": 11248019,
+      "bytes": 11245005,
       "requestsPerQuery": 2.7,
-      "latencyMsPerQuery": 0.19681929999999853
+      "latencyMsPerQuery": 0.1946819999999955
     },
     "C_catalog_graph_markdown": {
       "questions": 30,
@@ -47,13 +47,13 @@
       "falseSupportRate": 0.6666666666666666,
       "bytes": 1883930,
       "requestsPerQuery": 2.6333333333333333,
-      "latencyMsPerQuery": 0.16766940000000735
+      "latencyMsPerQuery": 0.17512086666666563
     }
   },
   "oneTimeBytes": {
-    "A_crawling": 34269040,
-    "B_catalog_graph_html": 279489,
-    "C_catalog_graph_markdown": 279489
+    "A_crawling": 35413159,
+    "B_catalog_graph_html": 291147,
+    "C_catalog_graph_markdown": 291147
   },
   "questions": [
     {
@@ -550,10 +550,10 @@
       "relevantDocuments": [],
       "relevantConcepts": [],
       "relevantRelations": [
-        "shares 2 concepts (governed-execution, reproducibility) with sovereign-agent-stack"
+        "shares 2 concepts (local-first, knowledge-compilation) with sovereign-intelligence-stack"
       ],
       "requiredPassages": [
-        "/blog/2026-07-21-compiling-medical-evidence-clinical-research-compiler is the write-up for /projects/sovereign-agent-stack"
+        "/blog/2026-09-04-sovereign-agent-stack-a-local-first-compile-time-ai-agent-framework is the write-up for /projects/sovereign-intelligence-stack"
       ],
       "expectedCitations": [],
       "expectedOutcome": "supported"

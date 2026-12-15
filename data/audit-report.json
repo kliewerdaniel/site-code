@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 215,
-    "published": 213,
+    "posts": 216,
+    "published": 214,
     "drafts": 2,
-    "articles": 213,
+    "articles": 214,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
     "contentUrls": 275,
-    "sitemapUrls": 275,
-    "builtPages": 274,
+    "sitemapUrls": 276,
+    "builtPages": 275,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 158945,
+        "bytes": 159483,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 222744,
+        "bytes": 223497,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -99,22 +99,22 @@
       },
       {
         "path": "/agents/claims.json",
-        "bytes": 113244,
+        "bytes": 113140,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/evidence.json",
-        "bytes": 55115,
+        "bytes": 55063,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/proposals.json",
-        "bytes": 7515,
+        "bytes": 7463,
         "contentType": "application/json; charset=utf-8"
       }
     ],
     "counts": {
-      "articles": 213,
+      "articles": 214,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 213,
+    "mirrors": 214,
     "fatal": 0,
     "findings": 0
   },
@@ -239,9 +239,9 @@
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 275,
-    "checked": 274,
-    "builtPages": 274,
+    "sitemapUrls": 276,
+    "checked": 275,
+    "builtPages": 275,
     "fatal": 0
   },
   "defectList": [
