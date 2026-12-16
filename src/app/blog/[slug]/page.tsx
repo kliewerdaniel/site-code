@@ -28,6 +28,7 @@ import {
   seo,
 } from "@/lib/seo";
 import {
+  conceptsForPost,
   conceptsForProject,
   projectsForPost,
   type Concept,
@@ -176,6 +177,10 @@ export default async function BlogPostPage({
   // something — a post that is not about a project gets no empty section.
   const partOfProjects = projectsForPost(slug);
   const bookLinks = linksForArticle(slug);
+  // Concepts this post is filed under, derived from its tags by the same join
+  // the /concepts pages use (conceptsForPost), so a CTA subject can never
+  // disagree with the concept's own article list.
+  const postConcepts = conceptsForPost(post);
   const chapterTitle = (n: number) =>
     CHAPTERS.find((c) => c.n === n)?.title ?? "";
   const partOfConcepts: Concept[] = [];
@@ -336,7 +341,8 @@ export default async function BlogPostPage({
 
         {/* The book, in context. A chapter recommendation when the manuscript
             names this article as further reading; otherwise the project the
-            article belongs to. Never the generic button. */}
+            article belongs to; otherwise the concepts it is filed under. Never
+            the generic button. */}
         {bookLinks.length > 0 ? (
           <BookContextCta
             className="mt-16"
@@ -350,6 +356,12 @@ export default async function BlogPostPage({
             className="mt-16"
             subject={partOfProjects[0].name}
             reason={`${partOfProjects[0].role} The book is the compiled long-form treatment of the same program — ${BOOK.chapters} chapters.`}
+          />
+        ) : postConcepts.length > 0 ? (
+          <BookContextCta
+            className="mt-16"
+            subject={postConcepts[0].name}
+            reason={`${postConcepts[0].oneLiner} This article is filed under that concept; the book is the compiled long-form treatment of the same territory — ${BOOK.chapters} chapters.`}
           />
         ) : null}
 
