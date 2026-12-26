@@ -1,17 +1,17 @@
 {
   "generatedBy": "scripts/audit-site.mjs",
   "counts": {
-    "posts": 216,
-    "published": 214,
+    "posts": 217,
+    "published": 215,
     "drafts": 2,
-    "articles": 214,
+    "articles": 215,
     "projects": 12,
     "concepts": 8,
     "chapters": 24,
     "verifiedChapterLinks": 0,
-    "contentUrls": 275,
-    "sitemapUrls": 276,
-    "builtPages": 275,
+    "contentUrls": 277,
+    "sitemapUrls": 277,
+    "builtPages": 276,
     "redirects": 35
   },
   "relations": {
@@ -74,7 +74,7 @@
       },
       {
         "path": "/llms-full.txt",
-        "bytes": 159483,
+        "bytes": 160143,
         "contentType": "text/plain; charset=utf-8"
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "path": "/agents/catalog.json",
-        "bytes": 223497,
+        "bytes": 224453,
         "contentType": "application/json; charset=utf-8"
       },
       {
@@ -99,22 +99,22 @@
       },
       {
         "path": "/agents/claims.json",
-        "bytes": 113140,
+        "bytes": 113104,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/evidence.json",
-        "bytes": 55063,
+        "bytes": 55045,
         "contentType": "application/json; charset=utf-8"
       },
       {
         "path": "/agents/proposals.json",
-        "bytes": 7463,
+        "bytes": 7445,
         "contentType": "application/json; charset=utf-8"
       }
     ],
     "counts": {
-      "articles": 214,
+      "articles": 215,
       "drafts": 2,
       "projects": 12,
       "concepts": 8,
@@ -143,7 +143,7 @@
     "findings": 0
   },
   "markdown": {
-    "mirrors": 214,
+    "mirrors": 215,
     "fatal": 0,
     "findings": 0
   },
@@ -233,15 +233,15 @@
     ]
   },
   "routes": {
-    "contentUrls": 275,
+    "contentUrls": 277,
     "handlers": 11,
     "redirects": 35,
     "not200": 0
   },
   "build": {
-    "sitemapUrls": 276,
-    "checked": 275,
-    "builtPages": 275,
+    "sitemapUrls": 277,
+    "checked": 276,
+    "builtPages": 276,
     "fatal": 0
   },
   "defectList": [

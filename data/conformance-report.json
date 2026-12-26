@@ -6,9 +6,9 @@
     "errors": 0,
     "warnings": 10,
     "info": 553,
-    "articles": 214,
+    "articles": 215,
     "graphEdges": 103,
-    "mirrors": 214
+    "mirrors": 215
   },
   "errors": [],
   "warnings": [
@@ -566,16 +566,16 @@
     "build: /blog/2024-10-12-django-react: <title> is 95 chars (> 70)",
     "build: /blog/2024-10-09-how-to-build-a-persona-based-blog-post-generator-with-large-language-models: <title> is 93 chars (> 70)",
     "build: /blog/2024-10-04-detailed-description-of-insight-journal: <title> is 77 chars (> 70)",
-    "/llms.txt: 3174 bytes, sha256:c0ce767f97ac",
-    "/llms-full.txt: 159483 bytes, sha256:19d7b3e0ea0a",
-    "/agents/catalog.json: 223497 bytes, sha256:9c89b788bf9f",
+    "/llms.txt: 3174 bytes, sha256:e5e2f59caba1",
+    "/llms-full.txt: 160143 bytes, sha256:ee6deee650eb",
+    "/agents/catalog.json: 224453 bytes, sha256:82bbe50e8031",
     "/agents/graph.json: 67650 bytes, sha256:9d7e72d0b7f7",
     "/agents/book.json: 20099 bytes, sha256:2d19b66085d4",
-    "/agents/claims.json: 113140 bytes, sha256:dee9c38fec3e",
-    "/agents/evidence.json: 55063 bytes, sha256:555c00b80558",
-    "/agents/proposals.json: 7463 bytes, sha256:6bd28b3e65cd",
-    "/agents/index.json: 3783 bytes, sha256:169a301013b1",
-    "214 markdown mirrors verified against the deterministic render",
+    "/agents/claims.json: 113104 bytes, sha256:158d8b6d5b3f",
+    "/agents/evidence.json: 55045 bytes, sha256:f12b35378977",
+    "/agents/proposals.json: 7445 bytes, sha256:3be568354fe4",
+    "/agents/index.json: 3783 bytes, sha256:7598567e2858",
+    "215 markdown mirrors verified against the deterministic render",
     "2 drafts excluded from the corpus"
   ],
   "checks": {
